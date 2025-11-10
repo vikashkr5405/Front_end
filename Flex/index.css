@@ -1,0 +1,74 @@
+/* Justify contents for x axis */
+/* align-items for Y axis */
+
+.parent {
+    border: 1px solid black;
+    height: 43vh;
+    display: flex;
+    flex-direction: column;
+    /* flex-direction: column; */
+    /* flex-direction: column-reverse; */
+    /* flex-direction: row-reverse; */
+    /* justify-content: center; */
+    /* justify-content: flex-end;
+     or justify-content: end; */
+    /* Total 9 Blocks on X and Y axis */
+    /* justify-content: center;   
+     align-items: center; */
+    /* justify-content: center;
+     align-items: flex-end; */
+    /* justify-content: space-around; */
+    /* justify-content: space-between; */
+    /* justify-content: space-evenly; */
+    /* flex-wrap: nowrap;  /* compress acording to parent 
+     flex-wrap: wrap;  No compress
+     flex-wrap: wrap-reverse; reverse wrap */
+    flex-flow: row;
+    /* justify-content: space-around; */
+    /* align-items: center; */
+}
+
+.child-1,
+.child-2,
+.child-3,
+.child-4 {
+    border: 1px solid black;
+    background-color: red;
+    height: 100px;
+    width: 100px;
+    display: flex;
+    /* justify-content: center;
+    align-items: center; */
+    /* margin: 5px; */
+}
+
+ /* .child-3 {
+    flex-shrink: 5;
+    /* compress the specific element according to screen size 
+}
+
+ .child-2{
+    flex-grow: 1;
+}
+.child-3{
+    flex-grow: 2;
+}  */
+
+
+.child-1{
+    background-color: white;
+}
+.child-2{
+    background-color: black;
+    color: white;
+    /* justify-self: flex-start;  */
+    align-self: flex-start; 
+}
+.child-3{
+    background-color: white;
+}
+.child-4{
+    color: white;
+    background-color: black;
+    align-self: center;
+}  

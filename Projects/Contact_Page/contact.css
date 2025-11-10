@@ -1,0 +1,128 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #f7f7f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+nav {
+    background-color: #333333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    margin-bottom: 1.2rem;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.2);
+}
+nav a{
+    color: white;
+    font-size: 1.2rem;
+    margin-right: 1.5rem;
+    text-decoration: none;
+}
+nav .right a{
+    background-color: #40b736;
+    padding: 0.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.contact-icon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.contact-icon img{
+    width: 7rem;
+    height: 7rem;
+}
+.contact-icon h1 {
+    font-family:calc();
+    text-align: center;
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.para h2 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-top: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.para p {
+    font-weight: 550;
+    color: #333333;
+    font-size: medium;
+}
+
+.form-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #ffffff;
+    border-radius: 5px;
+    width: 35rem;
+    margin: 2rem;
+    box-shadow: 0 0px 10px rgba(0, 0, 0, 0.2);
+}
+
+.form-box h2 {
+    font-size: 2rem;
+    font-weight: bold;
+    margin: 1rem;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.5rem;
+}
+
+form input,textarea
+{
+    background-color: transparent;
+    border: 1px solid #ccc;
+    width: 100%;
+    margin-bottom: 2rem;
+    padding: 0.5rem;
+    width: 33rem;
+}
+form textarea{
+    margin-bottom: 1rem;
+    padding: 1.5rem;
+    padding-top: 0.5em;
+}
+.form-box button{
+    background-color: #40b736;
+    color: aliceblue;
+    font-size: 20px;
+    padding: 10px 80px;
+    border-radius: 5px;
+    border: 1px solid #40b736;
+    cursor: pointer;
+    margin-bottom: 1.5rem;
+}
+.form-box button:hover{
+    cursor: pointer;
+    background-color: #5bbe04b4;
+}
+footer p{
+    background-color: #333333;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin: 1px 0px;
+}

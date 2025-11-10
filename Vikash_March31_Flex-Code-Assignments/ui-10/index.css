@@ -1,0 +1,30 @@
+.container {
+  /* TODO: implement the required code logic here */
+  display: flex;
+  justify-content: space-evenly;
+  gap: 20rem;
+}
+.left div {
+  height: 2rem;
+  width: 2rem;
+  background-color: yellow;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.right div {
+  height: 2rem;
+  width: 2rem;
+  background-color: yellow;
+  margin-top: 1.7rem;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.left div:last-child,
+.right div:last-child {
+  margin-top: 3rem;
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Page text | Layout-Page</title>
+    <style>
+        body{
+            margin: 0;
+            padding: 0;
+        }
+        .container
+        {
+            border: 2px solid black;
+            display: grid;
+            grid-template-areas: "nav nav nav"
+                                  "side article article"
+                                  "footer footer footer";
+        }
+        .items{
+            border: 2px solid red;
+        }
+        .item-1{
+            grid-area: nav;
+            background-color: aqua;
+            color: black;
+            height: 10vh;
+        }
+        .item-2{
+            grid-area: side;
+            background-color: antiquewhite;
+            color: black;
+            height: 80vh;
+        }
+        .item-3{
+            grid-area: article;
+            background-color: aquamarine;
+            color: black;
+            height: 80vh;
+        }
+        .item-3{
+            grid-area: footer;
+            background-color:blueviolet;
+            color: black;
+            height: 10vh;
+        }
+        .item-5{
+            grid-area: footer;
+            /* color: white; */
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="items item-1">1 Testing Navbar</div>
+        <div class="items item-2">2 Testing Aside</div>
+        <div class="items item-3">3 Testing main</div>
+        <div class="items item-4">4 Testing</div>
+        <div class="items item-5">5 Testing</div>
+    </div>
+</body>
+</html>

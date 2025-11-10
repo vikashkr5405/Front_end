@@ -1,0 +1,185 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #1A1C20;
+    margin: 0 auto;
+}
+a{
+    text-decoration: none;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    background-color: white;
+    height: 80px;
+    z-index: 100;
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+}
+nav .left a{
+    color: #40b736;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+nav .right a{
+    color: rgba(0, 0, 0, 0.715);
+    font-weight: 600;
+    margin: 0 10px;
+}
+nav .right a:hover{
+    background-color: #40b736;
+    border-radius: 4px;
+    color: white;
+    padding: 10px 20px;
+}
+.about{
+    background: linear-gradient(360deg, #efffef  0%, #b6fcae 100% );
+    padding: 100px 0 60px 0;
+}
+.about h1{
+    text-align: center;
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+.about #ab{
+    font-weight: 500;
+    font-size: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+.about .paraimg .logo img{
+    height: 15rem;
+    width: 20rem;
+    border-radius: 5px;
+}
+.about .paraimg{
+    display: flex;
+    margin: 50px 200px;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 60px;
+    text-align: left;
+}
+.about .paraimg .text{
+    flex: 5;
+    font-size: 1.3rem;
+    text-align: justify;
+}
+.about .paraimg .text form button{
+    background-color: #40b736;
+    color: aliceblue;
+    font-size: 20px;
+    padding: 10px 80px;
+    border-radius: 5px;
+    border: 1px solid #40b736;
+    margin-top: 100px;
+    cursor: pointer;
+}
+.about .paraimg .text form button:hover{
+    background-color: #1f9405;
+}
+.team .card img{
+    height: 250px;
+    width: 350px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+.team{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(238, 239, 240);
+    text-align: center;
+    padding-bottom: 50px;
+}
+.team h1{
+    margin: 50px;
+    font-size: 36px;
+}
+.team .card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* margin-left: 450px; */
+}
+.team .card .card1,
+.team .card .card2,
+.team .card .card3
+{
+    margin: 10px;
+    width: 350px;
+    box-sizing: border-box;
+    background-color:white;
+    height: 60vh;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+.team .card .card1:hover,
+.team .card .card2:hover,
+.team .card .card3:hover
+{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+.team .card .card1 h2,
+.team .card .card2 h2,
+.team .card .card3 h2
+{
+    font-size: 30px;
+    margin: 10px;
+}
+.team .card .card1 p,
+.team .card .card2 p,
+.team .card .card3 p
+{
+    color: #1a1c209a;
+}
+.team .card .card1 #email,
+.team .card .card2 #email,
+.team .card .card3 #email
+{
+    margin-bottom: 30px;
+    color: #1a1c20d3;
+}
+.team .card .card1 button,
+.team .card .card2 button,
+.team .card .card3 button
+{
+    background-color: #22e304;
+    font-size: larger;
+    color: white;
+    padding: 5px 90px;
+    border-radius: 10px;
+    border: 1px solid #22e304;
+    cursor: pointer;
+}
+.team .card .card1 button:hover,
+.team .card .card2 button:hover,
+.team .card .card3 button:hover{
+    background-color: #1f9405;
+}
+footer{
+    background-color: #222;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+@media (max-width:768px) {
+    body{
+        width: 100vh;
+    }
+    nav{
+        width: 100vh;
+    }
+}

@@ -1,0 +1,35 @@
+div{
+    text-align: center;
+    font-size: 90px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: red;
+    color: white;
+    display: none;
+}
+/* mobile screen */
+@media (max-width:425px){
+    .iphone{
+        display: block;
+    }
+}
+/* tablet screen */
+@media (min-width:426px) and (max-width:768px){
+    .tablet{
+        display: block;
+        background-color: blueviolet;
+    }
+}
+/* laptop screen */
+@media (min-width:769px) and (max-width:1024px) {
+    .laptop{
+        display: block;
+        background-color: green;
+    }
+}
+@media (min-width:1025px) {
+    .desktop{
+        display: block;
+        background-color: yellow;
+        color: black;
+    }
+}

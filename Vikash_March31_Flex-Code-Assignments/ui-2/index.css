@@ -1,0 +1,33 @@
+body{
+    height: 90vh;
+    display: flex;
+    align-items: center;
+}
+.container{
+    width: 20rem;
+    margin: 0px auto;
+    height: 20rem;
+    /* TODO: implement the required code logic here */
+    border: 2px dashed #797a7d;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container .dots{
+    width: 100%;
+    /* TODO: implement the required code logic here */
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.container .dots div{
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    width: 3rem;
+    height: 3rem;
+}

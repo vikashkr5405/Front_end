@@ -1,0 +1,44 @@
+.container {
+  /* TODO: implement the required code logic here */
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  width: 40rem;
+  height: 40rem;
+  justify-self: center;
+}
+
+.container div {
+  background-color: yellow;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container div:first-child {
+  width: 1.8rem;
+  height: 1.8rem;
+  /* TODO: implement the required code logic here */
+}
+
+.container div:nth-child(2) {
+  width: 4rem;
+  height: 4rem;
+  /* TODO: implement the required code logic here */
+  order: 3;
+}
+
+.container div:nth-child(3) {
+  width: 6rem;
+  height: 6rem;
+  /* TODO: implement the required code logic here */
+  order: 2;
+}
+
+.container div:last-child {
+  width: 2.5rem;
+  height: 2.5rem;
+  /* TODO: implement the required code logic here */
+  order: 1;
+}

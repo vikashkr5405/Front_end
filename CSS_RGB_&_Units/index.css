@@ -1,0 +1,135 @@
+/* Color Models */
+
+/* h1{
+    color: rgb(255, 0, 255)
+}  
+h2{
+    color: #0af8f8;
+}
+/* alpha for visibility(Ranges from 0 to 1) 
+h3 {
+    color: rgba(255, 0, 0, 0.5);
+}
+
+*/
+
+/* Units */
+/* Absolute Unit / Relative Unit 
+px  ---> 1 px = 1 screen dot
+pt --->  1pt = 1/72 inch
+cm ---> Mostly for print
+mm ---> Rare use in screen
+in ---> 1 in = 96px = 2.50cm
+pc ---> 1 pc = 12pt
+*/
+/* h1 {
+    font-size: 50pt;
+}
+
+h2 {
+    font-size: 10mm;
+} */
+
+/* Relative units 
+em,--> Relative to parent font-size
+rem,--> relative to root(html) font-size
+%,--> Parent element
+vw,-->Viewport Width 1vw = 1% of viewport window(window viewport is bydefault 100)
+vh,--> Viewport Height 1 vh = 1% of viewport Height
+*/
+
+/* div{
+    font-size: 50px;
+}
+p{
+    font-size: 1.5em;   // 1.5*50 = 75px 
+} 
+    */ 
+/* html{
+    font-size: 16px;
+}
+h1{
+    font-size: 3rem;
+}
+div{
+    font-size: 50px;
+}
+/* rem relative to html(root) element 
+p{
+    font-size: 1.5rem;
+} */
+ /* div{
+    border: 1px solid black;
+    width: 50%;
+ }
+ p{
+    border: 1px solid black;
+    width: 80%;
+    font-size: 120%;
+ } */
+  /* *{
+    margin: 0;
+    padding: 0;
+  }
+ div{
+    border: 1px solid black;
+    width: 100vw;
+    height: 100vh;
+ } */
+ 
+ /* Display / position */
+ /*  display
+
+    block --> It will occupy full width
+    ex --> div, section,p etc.
+
+    inline --> It will occupy space according to the content in it.
+    ex --> span, a, strong etc
+
+    inline-block --> It will be in a single line and we can manage it's height and width
+
+  */
+  /* div{
+    border: 1px solid black;
+    display: inline-block;
+  }
+  span{
+    border: 1px solid black;
+    margin: 2px;
+  }
+  /* p{
+    display: none;
+  } */ 
+   
+  /* Positions
+     static (default)
+     relative
+     absolute
+     fixed
+     sticky
+ */
+  div{
+    border: 1px solid black;
+    height: 200vh;
+    display: flex; 
+  }
+  p{
+    border: 1px solid black;
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+  }
+  /* .para2{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+  } */
+   /* .para3{
+    position: fixed;
+    bottom: 5px;
+    right: 15px;
+   } */
+.para3{
+    position: sticky;
+    top: 1px;
+}

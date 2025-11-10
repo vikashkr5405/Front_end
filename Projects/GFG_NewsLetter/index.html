@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription</title>
+    <style>
+        body{
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .container{
+            background-color: #ffffff;
+            padding: 70px;
+            box-sizing: border-box;
+            border-radius: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.5);
+            text-align: center;
+        }
+        .container h1{
+            font-size: 40px;
+            color: #38eb5f;
+            margin: 10px;
+        }
+        .container p{
+            font-size: 24px;
+            color: #0a0a0a85;
+            font-weight: 450;
+        }
+        .container form{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        input[type="email"]{
+            width: 50%;
+            padding: 12px;
+            margin-bottom: 15px;
+            border: 3px solid hsla(0, 0%, 0%, 0.952);
+            border-radius: 7px;
+        }
+        button{
+            background-color: crimson;
+            color: #ffffff;
+            padding: 10px 10px;
+            margin-top: 5px;
+            /* border: none; */
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover{
+            background-color: #65686b;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Subscribe to GFG Newletter</h1>
+        <p>Be updated with latest tecnologies</p>
+        <form>
+            <input type="email" name="email" id="email" placeholder="Enter Your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </div>
+</body>
+
+</html>

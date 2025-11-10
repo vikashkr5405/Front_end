@@ -1,0 +1,53 @@
+.container{
+    display: grid;
+    /* grid-template-columns: 100px 100px 100px; */
+    /* fr units */
+    /* grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 50px 50px 50px; */
+    /* gap: 10px; */
+    /* row-gap: 10px;
+    column-gap: 20px; */
+    /* justify-content: start;
+    align-items: center; */
+
+    /* Columns  repeat function */
+    /* 5 columns with 1fr equal sizes */
+    /* grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr); */
+
+    width: 100vh;
+    height: 100vh;
+    border: 2px solid black;
+
+    grid-template-columns: [first] 120px [second] 100px [t] 100px;
+    grid-template-rows: repeat(3,100px);
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+
+    /* grid-template-area */
+    /* This we are using in second file to build proper layout of the page */
+}
+.items{
+    border: 2px solid black;
+    height: 50px;
+    width: 50px;
+}
+/* .item-1{
+    /*  item 1 start from line 1 and end on 3 
+    grid-column: 1/3;
+    height: 100px;
+} */
+
+/* grid-template-area */
+
+/* .item-1{
+    grid-column: first/t;
+} */
+/* .item-4{
+    grid-column: first/t;
+} */
+.item-1{
+    grid-row: 1/3;
+    grid-column: 1/3;
+}

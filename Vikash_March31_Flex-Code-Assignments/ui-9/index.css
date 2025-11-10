@@ -1,0 +1,30 @@
+.container {
+    margin-top: 1.5rem;
+}
+
+.upper-div {
+    /* TODO: implement the required code logic here */
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+
+.lower-div {
+    /* TODO: implement the required code logic here */
+    display: flex;
+    flex-direction: column;
+    height: 10.6rem;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 1.3rem;
+}
+
+.dot {
+    background-color: yellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 50%;
+}

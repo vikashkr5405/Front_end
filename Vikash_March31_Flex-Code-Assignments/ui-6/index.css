@@ -1,0 +1,31 @@
+.container {
+      /* TODO: implement the required code logic here */
+      display: flex;
+      flex-direction: column;
+      width: 8rem;
+}
+
+.container div {
+      background-color: yellow;
+      width: 4rem;
+      height: 4rem;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+}
+.container div:nth-child(2) {
+      /* TODO: implement the required code logic here */
+      align-self: center;
+      
+}
+
+.container div:nth-child(3) {
+      /* TODO: implement the required code logic here */
+      align-self: flex-end;
+}
+
+.container div:last-child {
+      /* TODO: implement the required code logic here */
+      margin-left: 6rem;
+}

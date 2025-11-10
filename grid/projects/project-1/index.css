@@ -1,0 +1,49 @@
+body *{
+    font-size: 28px;
+}
+.container{
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    border: 2px solid #eb5757;
+}
+nav .left{
+    display: flex;
+    justify-self: flex-start;
+}
+nav .left li{
+    margin-right: 20px;
+    margin-left: 0;
+}
+nav .left,
+nav .right{
+    list-style: none;
+}
+nav .right li{
+    border-radius: 20%;
+    background-color: #e15177;
+    padding: 10px;
+    font-size: 16px;
+}
+main{
+    border: 2px solid #eb5757;
+}
+img{
+    width: 300px;
+    height: 300px;
+}
+.hero-section{
+    display: flex;
+    justify-content: space-around;
+    margin: 100px;
+}
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: 2px solid #eb5757;
+}

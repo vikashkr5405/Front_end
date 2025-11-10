@@ -1,0 +1,71 @@
+.container {
+    /* TODO: implement the required code logic here */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    width: 40rem;
+    height: 40rem;
+    justify-self: center;
+    gap: 0.5rem;
+}
+
+
+
+.left {
+    /* TODO: implement the required code logic here */
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.5rem;
+    width: 2em;
+}
+
+.right {
+    /* TODO: implement the required code logic here */
+    display: flex;
+    flex-direction: column;
+
+    gap: 0.5rem;
+    width: 2em;
+}
+
+
+.left div {
+    background-color: yellow;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.left div:first-child {
+    width: 1.4em;
+    height: 1.4rem;
+}
+
+.left div:last-child {
+    width: 1.8rem;
+    height: 1.8rem;
+    align-self: center;
+}
+
+
+
+.right div {
+    background-color: yellow;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.right div:first-child {
+    width: 1.8rem;
+    height: 1.8rem;
+    align-self: center;
+}
+
+.right div:last-child {
+    width: 1.4em;
+    height: 1.4rem;
+}

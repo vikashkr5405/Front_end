@@ -1,0 +1,38 @@
+.container {
+  /* TODO: implement the required code logic here */
+  display: flex;
+  justify-content: space-evenly;
+  width: 40rem;
+  height: 40rem;
+  justify-self: center;
+  gap: 10rem;
+}
+
+.container div {
+  background-color: yellow;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+}
+
+.container div:first-child {
+  width: 2rem;
+  height: 2rem;
+  /* TODO: implement the required code logic here */
+
+}
+
+.container div:nth-child(2) {
+  width: 5rem;
+  height: 5rem;
+  /* TODO: implement the required code logic here */
+  order: 2;
+}
+
+.container div:last-child {
+  width: 3rem;
+  height: 3rem;
+  /* TODO: implement the required code logic here */
+  order: 1;
+}

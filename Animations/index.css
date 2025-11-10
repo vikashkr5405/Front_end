@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* .container {
+    width: 100vw;
+    height: 100vh;
+    background-color: #f5f5dc;
+    border: 5px solid #000000;
+} */
+
+/* Example 1 */
+
+/*.box {
+    width: 350px;
+    height: 80px;
+    background-color: blue;
+    border-radius: 10px;
+    margin: 10px;
+    position: relative;
+    /* animation: name duration timing-function delay iteration-count direction fill-mode;
+     */
+/* animation-name: rightMovement; */
+/* animation-duration: 5s; */
+/* animation-iteration-count: 2; */
+/* animation-delay: 2s; */
+/* animation-timing-function: ease-out; */
+/* animation-timing-function: cubic-bezier(0.075, 0.82, 0.165, 1); */
+/* animation-timing-function: linear; */
+/* animation-direction: alternate-reverse; */
+/* animation-fill-mode: forwards; */
+
+
+/* duration timing-function delay iteration-count direction name 
+    animation: 2s linear 2s infinite alternate rightMovement; 
+
+}*/
+
+/* @keyframes rightMovement {
+    from{
+        top: 10px;
+        left: 0;
+    }
+    to{
+        top: 0;
+        left: 1200px;
+    }
+} */
+/* .box-2{
+    width: 150px;
+    height: 80px;
+    background-color: red;
+    border-radius: 10px;
+    margin: 10px;
+    position: relative;
+    top: 10px;
+    left: 0px; 
+} */
+
+/* Example 2 (Transform and translate
+(Unlike margin or top/left property --> Translate doesn't affect the 
+document flow. it also smoother for animations and transitions*/
+
+/* .box{
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    justify-self: center;
+    align-self: center;
+    /* Single Animation 
+    transition: transform 0.5s ease;
+} 
+
+.box:hover{
+    transform: translate(50px,30px);  /* small Animations 
+} */
+
+/* <!-- Example 3 ball --> */
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0f0f0;
+    height: 100vh;
+    margin: 0;
+}
+
+.ball{
+    width: 50px;
+    height: 50px;
+    background-color: blue;
+    border-radius: 50%;
+    position: relative;
+    animation: bounce 1s infinite ease-in-out;
+}
+
+/* @keyframes bounce {
+    0%,100%{
+        top: 0;
+
+    }50%{
+        top: 300px;
+    }
+} */
+ /* <!-- Example 4 Snake (Interview question) --> */
+  body{
+    background-color: #111;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+ }
+ .snake{
+    display: flex;
+    gap: 8px;
+ }
+ .snake span{
+    width: 15px;
+    height: 15px;
+    background-color: lime;
+    border-radius: 45%;
+    animation: move 1s infinite ease-in-out;
+ }
+ .snake span:nth-child(1){animation-delay: 0s;}
+ .snake span:nth-child(2){animation-delay: 0.1s;}
+ .snake span:nth-child(3){animation-delay: 0.2s;}
+ .snake span:nth-child(4){animation-delay: 0.3s;}
+ .snake span:nth-child(5){animation-delay: 0.4s;}
+
+ @keyframes move {
+    0%,100%{transform: translateY(0);}
+    50%{transform: translateY(-20px);}
+ } 
+
+       /* <!-- Example 5 Rotating loader animaton --> */
+/* body{
+    background-color: #222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+ }
+ .loader{
+    width: 50px;
+    height: 50px;
+    border: 5px solid #fff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    background: linear-gradient(to right,red,blue);
+ }
+ @keyframes spin {
+    0%{
+        transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+ } */
